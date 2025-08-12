@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\redde\\source\\repos\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|c:\\users\\redde\\source\\repos\\project\\project\\frmproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|C:\\Users\\redde\\source\\repos\\Project\\project\\frmresearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmresearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|c:\\users\\redde\\source\\repos\\project\\project\\frmproject.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmproject.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|c:\\users\\redde\\source\\repos\\project\\project\\frmproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|c:\\users\\redde\\source\\repos\\project\\project\\frmresearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmresearcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|C:\\Users\\redde\\source\\repos\\Project\\project\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|c:\\users\\redde\\source\\repos\\project\\project\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9B4667B-D0B0-4833-A069-B55DC7E5CEDF}|Project\\Project.csproj|solutionrelative:project\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmProject.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmProject.Designer.cs",
+              "RelativeDocumentMoniker": "Project\\frmProject.Designer.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmProject.Designer.cs",
+              "RelativeToolTip": "Project\\frmProject.Designer.cs",
+              "ViewState": "AgIAANgBAAAAAAAAAADgv1oCAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:41:43.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmMain.cs",
+              "RelativeDocumentMoniker": "Project\\frmMain.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmMain.cs",
+              "RelativeToolTip": "Project\\frmMain.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAnwBUBAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:36:37.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmProject.cs",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmProject.cs",
+              "RelativeDocumentMoniker": "Project\\frmProject.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmProject.cs*",
+              "RelativeToolTip": "Project\\frmProject.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAADgvxIAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T15:04:42.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmProject.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmProject.cs",
+              "RelativeDocumentMoniker": "Project\\frmProject.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmProject.cs [Design]*",
+              "RelativeToolTip": "Project\\frmProject.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T14:41:09.411Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmResearcher.cs",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmResearcher.cs",
+              "RelativeDocumentMoniker": "Project\\frmResearcher.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmResearcher.cs",
+              "RelativeToolTip": "Project\\frmResearcher.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAYwMoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T10:35:23.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmResearcher.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmResearcher.cs",
+              "RelativeDocumentMoniker": "Project\\frmResearcher.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmResearcher.cs [Design]",
+              "RelativeToolTip": "Project\\frmResearcher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T09:30:03.361Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmMain.cs",
+              "RelativeDocumentMoniker": "Project\\frmMain.cs",
+              "ToolTip": "C:\\Users\\redde\\source\\repos\\Project\\Project\\frmMain.cs [Design]",
+              "RelativeToolTip": "Project\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T04:03:14.801Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
